@@ -1,0 +1,88 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel World</title>
+ <link rel="stylesheet" href="./style.css">
+<style>
+ 
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>TravelWorld</h2>
+    <span class="menu-btn" onclick="toggleMenu()">☰</span>
+    <ul id="menu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<header>
+    <div>
+        <h1>Explore The World</h1>
+        <p>Travel • Discover • Enjoy</p>
+        <a href="#destinations" class="btn">Start Journey</a>
+    </div>
+</header>
+
+<section id="destinations">
+<h2>Popular Destinations</h2>
+<div class="cards">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34">
+        <div>
+            <h3>Paris</h3>
+            <p>City of love and culture.</p>
+        </div>
+    </div>
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad">
+        <div>
+            <h3>Bali</h3>
+            <p>Tropical paradise.</p>
+        </div>
+    </div>
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+        <div>
+            <h3>Dubai</h3>
+            <p>Luxury & modern life.</p>
+        </div>
+    </div>
+</div>
+</section>
+
+<section id="services">
+<h2>Our Services</h2>
+<div class="services">
+    <div class="service">✈ Flight Booking</div>
+    <div class="service">🏨 Hotel Booking</div>
+    <div class="service">🗺 Travel Guide</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<form onsubmit="return validateForm()">
+    <input type="text" id="name" placeholder="Your Name">
+    <input type="email" id="email" placeholder="Your Email">
+    <textarea id="message" rows="4" placeholder="Your Message"></textarea>
+    <button type="submit">Send Message</button>
+</form>
+</section>
+
+<footer>
+<p>© 2026 TravelWorld | All Rights Reserved</p>
+</footer>
+ 
+   <!-- Link to JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
+
